@@ -56,12 +56,11 @@ const handleScrollDebounce=debounce(()=>{
         el?.removeEventListener('scroll', handleScroll)
         el?.removeEventListener('scroll', handleScrollDebounce)
     }
-    
   }, [handleScroll])
 
   return (
     <div style={{ maxWidth: '500px', margin: '2rem auto' }}>
-      <h2>✅ Zustand Todo 练手</h2>
+      <h2>✅ Zustand Todo</h2>
 
       {/* 输入框区域 */}
       <div style={{ marginBottom: '1rem'}}>
