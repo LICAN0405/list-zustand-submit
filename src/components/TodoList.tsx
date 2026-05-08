@@ -1,18 +1,14 @@
 import { useEffect, useState } from 'react'
-// 导入状态仓库
 import { useTodoStore } from '../store/todoStore'
 
 export default function TodoList() {
-  // 组件内只拿需要的状态和方法
   const todos = useTodoStore((state) => state.todos)
   const addTodo = useTodoStore((state) => state.addTodo)
   const toggleTodo = useTodoStore((state) => state.toggleTodo)
   const deleteTodo = useTodoStore((state) => state.deleteTodo)
 
-  // 组件自己的本地状态（输入框）
   const [text, setText] = useState('')
 
-  // 提交新增
   const handleAdd = () => {
     if (!text.trim()) return
     addTodo(text)
